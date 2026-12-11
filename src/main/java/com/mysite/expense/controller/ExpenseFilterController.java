@@ -28,4 +28,11 @@ public class ExpenseFilterController {
         model.addAttribute("total", total);
         return "expenses-list";
     }
+
+    @GetMapping("/ping")
+    public String ping() {
+        List<ExpenseDTO> list = expService.getAllExpenses();
+        return "OK";
+    }
+
 }
