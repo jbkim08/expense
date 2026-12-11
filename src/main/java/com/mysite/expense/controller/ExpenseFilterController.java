@@ -30,11 +30,4 @@ public class ExpenseFilterController {
         return "expenses-list";
     }
 
-    @GetMapping("/ping")
-    @ResponseBody
-    public String ping() {
-        List<ExpenseDTO> list = expService.getAllExpenses();
-        return "OK";
-    }
-
 }
