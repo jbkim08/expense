@@ -8,6 +8,7 @@ import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.ModelAttribute;
+import org.springframework.web.bind.annotation.ResponseBody;
 
 import java.text.ParseException;
 import java.util.List;
@@ -30,6 +31,7 @@ public class ExpenseFilterController {
     }
 
     @GetMapping("/ping")
+    @ResponseBody
     public String ping() {
         List<ExpenseDTO> list = expService.getAllExpenses();
         return "OK";
